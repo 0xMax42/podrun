@@ -1,16 +1,20 @@
 #!/usr/bin/make -f
 
+include /usr/share/dpkg/architecture.mk
+
 %:
 	dh $@
 
 override_dh_auto_install:
-	make install DESTDIR=$(CURDIR)/debian/podrun
+	$(MAKE) install DESTDIR=$(CURDIR)/debian/podrun
 
 override_dh_auto_build:
-	:
+	# Podrun is built natively by debcrafter; never mislabel a host binary.
+	test "$(DEB_BUILD_ARCH)" = "$(DEB_HOST_ARCH)"
+	$(MAKE) build
 
 override_dh_auto_test:
-	:
+	$(MAKE) test
 
 override_dh_auto_clean:
-	:
+	$(MAKE) clean
