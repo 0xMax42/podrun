@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.0](https://git.0xmax42.io/maxp/podrun/compare/v0.2.0..v1.0.0) - 2026-12-29
+
+*Quod erat faciendum.*
+
+### 🚀 Features
+
+- [**breaking**] Introduce versioned Podrun 1.0 (#3) - ([672e8ac](https://git.0xmax42.io/maxp/podrun/commit/672e8ac0bf955b82fe2ed3cf812b6437142bf81d))
+
 ## [0.2.0](https://git.0xmax42.io/maxp/podrun/compare/v0.2.0-pre.1..v0.2.0) - 2026-12-26
 
 ### 🚀 Features
